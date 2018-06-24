@@ -17,7 +17,7 @@ RGB Sensor 3200
 
 https://www.conrad.de/de/arduino-erweiterungs-platine-colorimeter-tcs3200-schwarz-1503748.html?gclid=EAIaIQobChMI66X4_dnF1wIVYSrTCh3oGwoeEAQYAiABEgI--fD_BwE&insert_kz=VQ&hk=SEM&WT.srch=1&WT.mc_id=google_pla&s_kwcid=AL!222!3!231682502090!!!g!!&ef_id=VeWaOwAAAQ76ohMB:20171117132220:s
 
-#architecture:
+architecture:
 
 Me-Arm controlling:
 https://pm.f1.htw-berlin.de/redmine/attachments/download/8467/MeArmSteuerung.jpg
