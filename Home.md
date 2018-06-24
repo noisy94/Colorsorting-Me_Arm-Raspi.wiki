@@ -4,7 +4,7 @@ Welcome to the Colorsorting-Me_Arm-Raspi wiki!
 
 
 
-# **Materials:**
+## **Materials:**
 
 RaspberryPi 3,
 Me Arm,
@@ -39,7 +39,7 @@ Layout:
 https://pm.f1.htw-berlin.de/redmine/attachments/download/8418/Layout.jpg
 
 
-### **Detail specification:**
+## **Detail specification:**
 
 Me-Arm:
 At the Me arm we first occupied the single servomotors with one GPIO pin each. After that we filled the ChangeDutyCycle function with the parameters that you have performed the desired movements.
