@@ -54,5 +54,5 @@ RGB-Sensor:
 The RGB sensor detects the photodiode according to the high / low settings of the S3 and S2 values for Red Green Blue Clear. If so, the value for the color is counted up via a binary counter.
 
 
-operation manual:
+## **operation manual**:
 After executing the code, only one object to be sorted has to be placed on the "RGB sensor setup".
