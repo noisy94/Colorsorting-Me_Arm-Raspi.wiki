@@ -19,4 +19,5 @@ https://www.conrad.de/de/arduino-erweiterungs-platine-colorimeter-tcs3200-schwar
 
 #architecture:
 
-![Me-Arm controlling]https://pm.f1.htw-berlin.de/redmine/attachments/download/8467/MeArmSteuerung.jpg
+Me-Arm controlling:
+https://pm.f1.htw-berlin.de/redmine/attachments/download/8467/MeArmSteuerung.jpg
