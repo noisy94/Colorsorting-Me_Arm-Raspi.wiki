@@ -21,3 +21,15 @@ https://www.conrad.de/de/arduino-erweiterungs-platine-colorimeter-tcs3200-schwar
 
 Me-Arm controlling:
 https://pm.f1.htw-berlin.de/redmine/attachments/download/8467/MeArmSteuerung.jpg
+
+RGB-Sensor:
+https://pm.f1.htw-berlin.de/redmine/attachments/download/8420/Sensor.jpg
+
+RGB-Sensor 3200 info:
+https://pm.f1.htw-berlin.de/redmine/attachments/download/8468/SensorFunction.jpg
+
+DOG- Display:
+https://pm.f1.htw-berlin.de/redmine/attachments/download/8419/LCD_4_bit_mode.jpg
+
+Layout:
+https://pm.f1.htw-berlin.de/redmine/attachments/download/8418/Layout.jpg
