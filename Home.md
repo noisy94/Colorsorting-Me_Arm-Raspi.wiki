@@ -50,19 +50,19 @@ https://pm.f1.htw-berlin.de/redmine/attachments/download/8418/Layout.jpg
 
 ## **Detail specification:**
 
-Me-Arm:
+**Me-Arm**:
 
 At the Me arm we first occupied the single servomotors with one GPIO pin each. After that we filled the ChangeDutyCycle function with the parameters that you have performed the desired movements.
 
-RGB-LED:
+**RGB-LED**:
 
 The RGB LED is each of the 3 colors on 3 individual GPIO pins occupied so that depending on where you send a 1 sends the corresponding color.
 
-LCD-Display:
+**LCD-Display**:
 
 The LCD display uses the send_a_character & show function to return the detected color intensities.
 
-RGB-Sensor:
+**RGB-Sensor**:
 
 The RGB sensor detects the photodiode according to the high / low settings of the S3 and S2 values for Red Green Blue Clear. If so, the value for the color is counted up via a binary counter.
 
